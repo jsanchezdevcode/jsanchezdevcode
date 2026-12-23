@@ -1,100 +1,85 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Jose%20Luis%20S%C3%A1nchez%20%C3%81valos&fontSize=42&fontAlignY=35&desc=Senior%20Backend%20Dev%20%7C%20.NET%20%7C%20Mobile%20%7C%20AI&descAlignY=55&descSize=18&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Jose%20Luis%20S%C3%A1nchez%20%C3%81valos&fontSize=42&fontAlignY=35&desc=Senior%20Full%20Stack%20Developer%20%7C%20.NET%20%7C%20Mobile%20%7C%20IA%20aplicada&descAlignY=55&descSize=18&animation=fadeIn" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Desarrollador+Senior+Full+Stack+.NET+%2F+C%23;Mobile+Dev+%7C+Java+%7C+Kotlin+%7C+Flutter;IA+%7C+Ollama+%7C+vLLM+%7C+LiteLLM+%7C+Claude;Cloud+%26+DevOps+%7C+Azure+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=jsanchezdevcode.jsanchezdevcode" alt="visitor badge"/>
   <img src="https://img.shields.io/badge/📍_Paraguay-2E9EF7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/💼_10+-años-2E9EF7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/💼_10+_años-2E9EF7?style=flat-square"/>
 </p>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 ### 🚀 Sobre mí
 
-> Desarrollador de software con **más de 10 años de experiencia** construyendo soluciones móviles y web. Actualmente **Senior Full Stack Developer** en .NET / C#, con foco en **IA aplicada**: integración de **LLMs** (Ollama, vLLM, LiteLLM) y despliegues en **Azure**.
+Desarrollador con **más de 10 años** construyendo soluciones web y móviles. Hoy me enfoco en **IA aplicada**: conectar modelos de lenguaje con herramientas y sistemas reales, y decidir cómo diseñarlo y desplegarlo.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Receptivo a nuevos desafíos profesionales y colaboraciones en proyectos**, presenciales o remotos.
 
-**🧠 Enfoque actual**
-- Backend `.NET` / `C#` / `Python`
-- Integración de **LLMs** en producción
-- Utilizacion de **LiteLLM**
-- Experimentación con **PyTorch**
-- Cloud & despliegues en **Azure**
+> 🇬🇧 Senior full stack developer from Paraguay with 10+ years in web and mobile. Currently focused on applied AI (MCP servers, LLM integration). Interested in new professional challenges and project collaborations, including remote.
 
-</td>
-<td width="50%" valign="top">
+### 🔭 En qué estoy
 
-**📱 Stack amplio**
-- Móvil: `Java` · `Kotlin` · `Flutter`
-- Web: `ASP.NET MVC / Web API` · `Razor` · `Visual Basic` · `React`
-- Datos: `SQL Server` · `Oracle` · `MongoDB` · `Redis` · `SQLite`
-- Infra: `Docker` · `Kubernetes` · `Azure`
-- ETL: `Pentaho`
+- 🔌 Construyendo **servidores MCP y workers**
+- 🧪 Laboratorio local para probar modelos con **vLLM**
+- 📚 Aprendiendo **Go** y **Rust**
 
-</td>
-</tr>
-</table>
+### 💼 Proyectos
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+| Proyecto | Qué hace | Estado |
+|---|---|---|
+| **Control de estacionamiento con QR** | Registro de entradas leyendo QR con la cámara del teléfono, con panel web de administración | En uso |
+| **Plataforma de cursos** | Permite que los usuarios del cliente creen y armen sus cursos. S3, Bunny y despliegue completo en DigitalOcean | En uso |
+| **App web para fans** | Proyecto de fans, adaptable a cualquier pantalla | En desarrollo |
+| **App móvil de gimnasio** | Aplicación para entrenar | En desarrollo |
+| **Plugins para Claude Code** | Consumo del plan y del contexto, avisos, vista de imágenes y comandos propios (resumen de cambios, TODOs, commits pendientes) | Uso personal |
 
-### 🛠️ Stack tecnológico
+El código es privado por ahora. Pronto publicaré repositorios de muestra.
 
-<div align="center">
+### 🛠️ Stack
 
-**🧠 Agent IA & LLM**
+**IA y LLMs:** MCP · LiteLLM · vLLM · Ollama · Claude Code · PyTorch (experimentación)
 
-<img src="https://skillicons.dev/icons?i=py&theme=dark" />
-<img src="https://cdn.simpleicons.org/ollama/white" width="48" height="48" />
-<img src="https://cdn.simpleicons.org/vllm/30A2FF" alt="VLLM" width="48" height="48">
-<img src="https://cdn.simpleicons.org/claudecode/D97757" alt="ClaudeCode" width="48" height="48">
-<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
-<img src="https://svgl.app/library/warp.svg"  alt="Warp" width="48" height="48"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch&theme=dark" />
+  <img src="https://cdn.simpleicons.org/ollama/white" alt="Ollama" width="48" height="48"/>
+  <img src="https://cdn.simpleicons.org/vllm/30A2FF" alt="vLLM" width="48" height="48"/>
+  <img src="https://cdn.simpleicons.org/claudecode/D97757" alt="Claude Code" width="48" height="48"/>
+  <img src="https://svgl.app/library/warp.svg" alt="Warp" width="48" height="48"/>
+</p>
 
+**Backend y web:** C# / .NET · ASP.NET MVC y Web API · Razor · Visual Basic
 
-**📱 Mobile**
+<img src="https://skillicons.dev/icons?i=dotnet,cs,py,fastapi,rabbitmq,html,css,js,react,nextjs,nodejs,vite,nginx&theme=dark" />
+
+**Móvil**
 
 <img src="https://skillicons.dev/icons?i=java,kotlin,dart,flutter,androidstudio&theme=dark" />
 
-**⚙️ Backend & Web**
+**Datos:** Oracle · SQL Server · Pentaho (ETL)
 
-<img src="https://skillicons.dev/icons?i=dotnet,fastapi,rabbitmq,cs,py,html,css,js,react,nextjs,nginx,nodejs,vite&theme=dark" />
+<p>
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,sqlite&theme=dark" />
+  <img src="https://svgl.app/library/supabase.svg" alt="Supabase" width="48" height="48"/>
+  <img src="https://svgl.app/library/sql-server.svg" alt="SQL Server" width="48" height="48"/>
+</p>
 
-**☁️ Cloud & DevOps**
+**Cloud y DevOps:** DigitalOcean · S3 · Bunny
 
 <img src="https://skillicons.dev/icons?i=azure,firebase,docker,kubernetes&theme=dark" />
 
-**🗄️ Datos**
-
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis,sqlite&theme=dark" />
-<img src="https://svgl.app/library/supabase.svg"  alt="Supabase" width="48" height="48"/>
-<img src="https://svgl.app/library/sql-server.svg"  alt="SQLServer" width="48" height="48"/>
-
-**🧰 Herramientas**
+**Herramientas**
 
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,visualstudio,postman&theme=dark" />
 
-</div>
+**Aprendiendo**
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+<img src="https://skillicons.dev/icons?i=go,rust&theme=dark" />
 
 ### 📊 Estadísticas de GitHub
 
 <div align="center">
-<br>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=jsanchezdevcode&theme=catppuccin-mocha&hide_border=true)](https://git.io/streak-stats)
 
 </div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
 ### 🐍 Mi actividad en GitHub
 
@@ -106,16 +91,13 @@
 </picture>
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+### 🌐 Contacto
 
-### 🌐 Conecta conmigo
+Conversemos sobre proyectos, colaboraciones o nuevos desafíos.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jose-luis-enrique-sanchez-avalos-26468539" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-2E9EF7?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/jsanchezdevcode" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=2E9EF7"/>
   </a>
 </p>
 
