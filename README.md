@@ -27,7 +27,7 @@ Desarrollador con **más de 10 años** construyendo soluciones web y móviles. H
 |---|---|---|
 | **Control de estacionamiento con QR** | Registro de entradas leyendo QR con la cámara del teléfono, con panel web de administración | En uso |
 | **Plataforma de cursos** | Permite que los usuarios del cliente creen y armen sus cursos. S3, Bunny y despliegue completo en DigitalOcean | En uso |
-| **App web para fans** | Proyecto de fans, adaptable a cualquier pantalla | En desarrollo |
+| **App web para fans de Pokémon** | Proyecto de fans, adaptable a cualquier pantalla | En desarrollo |
 | **App móvil de gimnasio** | Aplicación para entrenar | En desarrollo |
 | **Plugins para Claude Code** | Consumo del plan y del contexto, avisos, vista de imágenes y comandos propios (resumen de cambios, TODOs, commits pendientes) | Uso personal |
 
@@ -72,14 +72,6 @@ El código es privado por ahora. Pronto publicaré repositorios de muestra.
 **Aprendiendo**
 
 <img src="https://skillicons.dev/icons?i=go,rust&theme=dark" />
-
-### 📊 Estadísticas de GitHub
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=jsanchezdevcode&theme=catppuccin-mocha&hide_border=true)](https://git.io/streak-stats)
-
-</div>
 
 ### 🐍 Mi actividad en GitHub
 
