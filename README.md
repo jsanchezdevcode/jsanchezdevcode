@@ -25,17 +25,18 @@ Desarrollador con **más de 10 años** construyendo soluciones web y móviles. H
 
 | Proyecto | Qué hace | Estado |
 |---|---|---|
+| **Subverbum** | Subtítulos traducidos entre inglés y español con modelos locales (faster-whisper, Argos, Ollama). FastAPI y React | En desarrollo |
 | **Control de estacionamiento con QR** | Registro de entradas leyendo QR con la cámara del teléfono, con panel web de administración | En uso |
 | **Plataforma de cursos** | Permite que los usuarios del cliente creen y armen sus cursos. S3, Bunny y despliegue completo en DigitalOcean | En uso |
 | **App web para fans de Pokémon** | Proyecto de fans, adaptable a cualquier pantalla | En desarrollo |
 | **App móvil de gimnasio** | Aplicación para entrenar | En desarrollo |
-| **Plugins para Claude Code** | Consumo del plan y del contexto, avisos, vista de imágenes y comandos propios (resumen de cambios, TODOs, commits pendientes) | Uso personal |
+| **Plugins para Claude Code** | Consumo del plan y del contexto, avisos, vista de imágenes y comandos propios (preparar proyectos, resumen de cambios, TODOs, commits pendientes) | Uso personal |
 
 El código es privado por ahora. Pronto publicaré repositorios de muestra.
 
 ### 🛠️ Stack
 
-**IA y LLMs:** MCP · LiteLLM · vLLM · Ollama · Claude Code · PyTorch (experimentación)
+**IA y LLMs:** MCP · LiteLLM · vLLM · Ollama · faster-whisper · Argos Translate · Claude Code · PyTorch (experimentación)
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,pytorch&theme=dark" />
@@ -47,7 +48,7 @@ El código es privado por ahora. Pronto publicaré repositorios de muestra.
 
 **Backend y web:** C# / .NET · ASP.NET MVC y Web API · Razor · Visual Basic
 
-<img src="https://skillicons.dev/icons?i=dotnet,cs,py,fastapi,rabbitmq,html,css,js,react,nextjs,nodejs,vite,nginx&theme=dark" />
+<img src="https://skillicons.dev/icons?i=dotnet,cs,py,fastapi,rabbitmq,html,css,js,ts,react,nextjs,nodejs,vite,nginx&theme=dark" />
 
 **Móvil**
 
